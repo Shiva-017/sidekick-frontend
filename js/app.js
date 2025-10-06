@@ -31,7 +31,7 @@ class App {
         // Initialize sentence buffer and TTS queue
         this.sentenceBuffer = new SentenceBuffer();
         this.ttsQueue = new TTSQueue({
-            rate: 1.1, // Slightly faster for navigation
+            rate: 1.0, // Natural speaking rate
             pitch: 1.0,
             volume: 1.0,
             lang: 'en-US'
