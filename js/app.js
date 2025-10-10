@@ -39,7 +39,7 @@ class App {
         
         // Connect sentence buffer to TTS queue
         this.sentenceBuffer.onSentence = (sentence) => {
-            console.log('📢 [App] Complete sentence ready:', sentence);
+            console.log('[App] Sentence ready for TTS:', sentence);
             this.ttsQueue.enqueue(sentence);
         };
     }
