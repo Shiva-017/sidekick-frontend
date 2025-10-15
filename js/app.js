@@ -109,7 +109,7 @@ class App {
             this.audioUnlocked = true;
             
             // Speak confirmation
-            this.ttsQueue.enqueue('SideKick ready. Starting camera.');
+            this.ttsQueue.enqueue('SideKick is ready. Starting camera.');
             
             // Hide start button, show camera controls
             if (this.startSidekickBtn) {
