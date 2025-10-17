@@ -45,7 +45,7 @@ class App {
     }
 
     async init() {
-        console.log('🚀 Initializing SideKick app...');
+        console.log('[App] Initializing SideKick...');
         
         // Check if elements exist
         if (!this.video || !this.canvas || !this.captureBtn || !this.startBtn || !this.stopBtn) {
