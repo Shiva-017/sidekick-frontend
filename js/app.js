@@ -100,7 +100,7 @@ class App {
      * Start SideKick - unlocks audio and initializes app (required for mobile)
      */
     async startSideKick() {
-        console.log('🚀 [App] Starting SideKick...');
+        console.log('[App] Starting SideKick...');
         
         try {
             // Unlock audio (required for mobile TTS)
