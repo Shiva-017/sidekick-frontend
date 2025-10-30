@@ -62,7 +62,7 @@ class App {
         
         // Initialize camera
         camera.init(this.video, this.canvas);
-        console.log('✅ Camera initialized');
+        console.log('[App] Camera initialized');
         
         // Setup event listeners
         this.setupEventListeners();
