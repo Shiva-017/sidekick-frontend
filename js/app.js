@@ -77,7 +77,7 @@ class App {
             console.log('✅ Camera is available');
         }
         
-        console.log('✅ App initialization complete');
+        console.log('[App] Initialization complete');
     }
 
     setupEventListeners() {
