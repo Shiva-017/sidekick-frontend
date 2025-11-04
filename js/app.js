@@ -71,7 +71,7 @@ class App {
         // Check camera availability
         const available = await camera.isAvailable();
         if (!available) {
-            this.showStatus('Camera not available', 'error');
+            this.showStatus('Camera unavailable on this device', 'error');
             console.warn('⚠️ Camera not available');
         } else {
             console.log('✅ Camera is available');
