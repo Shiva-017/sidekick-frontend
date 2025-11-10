@@ -201,7 +201,7 @@ class App {
 
         if (!camera.isActive) {
             console.warn('⚠️ Camera not active');
-            this.showStatus('Please start camera first', 'error');
+            this.showStatus('Start the camera before capturing', 'error');
             return;
         }
         
