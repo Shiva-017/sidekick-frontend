@@ -360,7 +360,7 @@ class App {
 
     displayResult(result) {
         if (!result) {
-            this.outputEl.textContent = 'No result';
+            this.outputEl.textContent = 'No result returned';
             return;
         }
 
