@@ -378,7 +378,7 @@ class App {
             html += `<div class="result-tags">Tags: ${result.tags.join(', ')}</div>`;
         }
 
-        this.outputEl.innerHTML = html || 'No data available';
+        this.outputEl.innerHTML = html || 'No data in response';
     }
 
     showStatus(message, type = 'info') {
