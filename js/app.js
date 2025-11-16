@@ -226,7 +226,7 @@ class App {
             this.showStatus('Capturing image...', 'info');
 
             // Capture image (single frame from video preview)
-            let imageBlob = await camera.capture('image/jpeg', 0.75);
+            let imageBlob = await camera.capture('image/jpeg', 0.8);
             
             // Record capture time for throttling
             this.lastCaptureTime = Date.now();
