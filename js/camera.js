@@ -33,7 +33,7 @@ class CameraManager {
      * @returns {Promise<void>}
      */
     async start(facingMode = null) {
-        // Stop existing stream if active
+        // Stop any existing stream before starting a new one
         if (this.isActive) {
             this.stop();
         }
