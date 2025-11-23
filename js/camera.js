@@ -46,7 +46,7 @@ class CameraManager {
             const constraints = {
                 video: {
                     facingMode: requestedFacingMode === 'environment' 
-                        ? { ideal: 'environment' } // Prefer back camera
+                        ? { ideal: 'environment' } // Prefer rear camera for navigation use case
                         : { ideal: 'user' }, // Fallback to front
                     width: { ideal: config.camera.width },
                     height: { ideal: config.camera.height }
