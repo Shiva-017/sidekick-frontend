@@ -139,7 +139,7 @@ class CameraManager {
      * @param {number} quality - Image quality (0-1) for JPEG
      * @returns {Promise<Blob>}
      */
-    async capture(format = 'image/jpeg', quality = 0.92) {
+    async capture(format = 'image/jpeg', quality = 0.85) {
         if (!this.video || !this.canvas) {
             throw new Error('Camera not initialized');
         }
