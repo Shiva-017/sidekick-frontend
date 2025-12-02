@@ -150,7 +150,7 @@ class CameraManager {
 
         const ctx = this.canvas.getContext('2d');
         
-        // Draw current video frame to canvas
+        // Draw latest video frame onto canvas for capture
         ctx.drawImage(
             this.video,
             0,
