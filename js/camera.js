@@ -85,7 +85,7 @@ class CameraManager {
                         console.log('[Camera] ✅ Front camera started as fallback');
                     }
                 } catch (fallbackError) {
-                    throw new Error(`Failed to start camera: ${error.message}`);
+                    throw new Error(`Camera start failed: ${error.message}`);
                 }
             } else {
                 throw new Error(`Failed to start camera: ${error.message}`);
