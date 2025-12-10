@@ -53,7 +53,7 @@ class CameraManager {
                 }
             };
 
-            console.log('[Camera] Requesting camera with facingMode:', requestedFacingMode);
+            console.log('[Camera] Requesting facingMode:', requestedFacingMode);
             
             this.stream = await navigator.mediaDevices.getUserMedia(constraints);
 
