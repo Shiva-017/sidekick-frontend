@@ -198,7 +198,7 @@ class CameraManager {
      */
     getDimensions() {
         if (!this.video) {
-            return { width: 0, height: 0 };
+            return { width: 0, height: 0 }; // video not initialised
         }
 
         return {
