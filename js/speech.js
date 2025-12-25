@@ -63,7 +63,7 @@ class SpeechManager {
         };
 
         utterance.onerror = (error) => {
-            console.error('Speech synthesis error:', error);
+            console.warn('[Speech] Synthesis error, skipping utterance:', error.type);
             // Continue with next item even on error
             this.processQueue();
         };
