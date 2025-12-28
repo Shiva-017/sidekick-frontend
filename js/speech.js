@@ -58,7 +58,7 @@ class SpeechManager {
         utterance.volume = options.volume || config.speech.volume;
 
         utterance.onend = () => {
-            // Process next item in queue
+            // Continue processing queue even after error
             this.processQueue();
         };
 
