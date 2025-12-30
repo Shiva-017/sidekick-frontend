@@ -29,7 +29,7 @@ class SpeechManager {
             return;
         }
 
-        // Add to queue
+        // Enqueue text for sequential playback
         this.queue.push({ text: trimmedText, options });
 
         // Start speaking if not already
