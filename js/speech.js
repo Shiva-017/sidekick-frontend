@@ -32,7 +32,7 @@ class SpeechManager {
         // Enqueue text for sequential playback
         this.queue.push({ text: trimmedText, options });
 
-        // Start speaking if not already
+        // Kick off queue processing if idle
         if (!this.isSpeaking) {
             this.processQueue();
         }
