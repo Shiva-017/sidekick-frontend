@@ -23,7 +23,7 @@ class SpeechManager {
             return;
         }
 
-        // Trim and filter empty text
+        // Guard against blank strings before queuing
         const trimmedText = text.trim();
         if (!trimmedText) {
             return;
