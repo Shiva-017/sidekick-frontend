@@ -42,7 +42,7 @@ class ApiClient {
 
             return response;
         } catch (error) {
-            console.error('API request failed:', error);
+            console.error('[API] Request failed:', error.message);
             throw error;
         }
     }
