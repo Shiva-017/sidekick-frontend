@@ -112,7 +112,7 @@ class CameraManager {
         
         console.log(`[Camera] Switching from ${currentFacingMode} to ${targetFacingMode}`);
         
-        // Stop current stream and start with new facing mode
+        // Restart stream with the opposite facing mode
         this.stop();
         await this.start(targetFacingMode);
     }
