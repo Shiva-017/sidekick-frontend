@@ -159,7 +159,7 @@ class CameraManager {
             this.canvas.height
         );
 
-        // Convert canvas to blob
+        // Encode canvas frame as a compressed image blob
         return new Promise((resolve, reject) => {
             this.canvas.toBlob(
                 (blob) => {
