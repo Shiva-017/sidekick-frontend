@@ -66,7 +66,7 @@ class CameraManager {
         } catch (error) {
             console.error('[Camera] ❌ Error starting camera:', error);
             
-            // If back camera fails, try front camera as fallback
+            // Back camera unavailable — retry with front camera
             if (facingMode === 'environment' || config.camera.facingMode === 'environment') {
                 console.log('[Camera] ⚠️ Back camera failed, trying front camera...');
                 try {
