@@ -47,7 +47,7 @@ class CameraManager {
                 video: {
                     facingMode: requestedFacingMode === 'environment' 
                         ? { ideal: 'environment' } // Prefer rear camera for navigation use case
-                        : { ideal: 'user' }, // Fallback to front
+                        : { ideal: 'user' }, // Fall back to front camera
                     width: { ideal: config.camera.width },
                     height: { ideal: config.camera.height }
                 }
